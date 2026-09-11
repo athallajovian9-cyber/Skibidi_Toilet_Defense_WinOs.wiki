@@ -1,0 +1,1 @@
+*Skibidi Toilet Defense — Sigma Edition* wiki. Tuning values pulled directly from the game source. Found an error? Edit the page and push.
