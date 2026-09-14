@@ -21,6 +21,7 @@ No installs, no servers. Open the file, pick a difficulty, survive.
 | [[Titans]] | The 3 colossi + LEGENDARY ELITE roster |
 | [[Mods]] | The built-in MOD TRAINER |
 | [[Tips]] | Survival and scoring tricks |
+| [[Linux-Installation]] | Download, extract, run & troubleshoot on Linux |
 
 ## The goal
 
